@@ -1,0 +1,23 @@
+@page {
+  size: A4;
+  margin: 22mm;
+  @top-center { font: 9pt sans-serif; color: #465568; }
+  @bottom-center { content: counter(page); font: 9pt sans-serif; color: #465568; }
+}
+html { color: #172333; font: 11pt/1.5 "Noto Serif", "Noto Sans Devanagari", "Nirmala UI", Georgia, serif; }
+body { margin: 0; padding: 0; max-width: none; }
+h1, h2, h3, h4, h5, h6 { font-family: "Noto Sans", "Noto Sans Devanagari", "Nirmala UI", Arial, sans-serif; break-after: avoid; color: #183955; }
+main h1, section h1 { break-before: page; }
+header#title-block-header { text-align: left; padding-top: 30mm; }
+header h1.title { font-size: 31pt; }
+a { color: #185986; }
+table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+thead { display: table-header-group; background: #e9eff4; }
+th, td { padding: 5pt; border: .5pt solid #9daeba; overflow-wrap: anywhere; }
+tr { break-inside: avoid; }
+pre { padding: 8pt; background: #f2f5f8; white-space: pre-wrap; overflow-wrap: anywhere; }
+code { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+img { max-width: 100%; max-height: 210mm; }
+figure { break-inside: avoid; margin: 1em 0; }
+figcaption { font-size: 9pt; color: #465568; }
+blockquote { border-left: 2pt solid #9daeba; padding-left: 9pt; }

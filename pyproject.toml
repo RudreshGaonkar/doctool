@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doctool"
+version = "0.1.0"
+description = "Selective document reading and offline Markdown rendering"
+requires-python = ">=3.11"
+dependencies = [
+    "python-docx>=1.1",
+    "python-pptx>=1.0",
+    "openpyxl>=3.1",
+    "lxml>=6.1,<6.2; sys_platform == 'win32' and python_version == '3.15'",
+    "pymupdf>=1.26,<2",
+    "pymupdf4llm>=0.0.27,<1",
+]
+
+[project.optional-dependencies]
+render = ["PyYAML>=6", "weasyprint>=66", "pypandoc-binary>=1.15"]
+ocr = ["pytesseract>=0.3.13", "Pillow>=10"]
+pdf-advanced = ["docling>=2"]
+test = ["pytest>=8", "psutil>=6"]
+
+[project.scripts]
+doctool = "doctool.cli:main"
+doctool-mcp = "doctool.mcp_server:main"
+
+[tool.setuptools.package-data]
+doctool = ["renderers/templates/*.css"]

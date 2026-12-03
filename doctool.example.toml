@@ -1,0 +1,8 @@
+allowed_roots = ["."]
+default_max_tokens = 4000
+worker_timeout_seconds = 300
+worker_memory_mb = 2048
+id_patterns = ['FR-\d+', 'NFR-\d+', 'REQ-\d+(\.\d+)*', 'US-\d+']
+default_template = "default"
+pdf_engine = "weasyprint"
+allow_remote_assets = false
